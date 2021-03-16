@@ -2,5 +2,5 @@
 
 La wiki está dividida en dos.
 
-- Por un lado la documentación referida al código.
-- Por otro, la wiki de la historia y el mundo.
+- [[Code Wiki]]: la documentación referida al código.
+- [[World Building Wiki]]: la wiki de la historia y el mundo.
