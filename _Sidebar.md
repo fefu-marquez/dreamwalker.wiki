@@ -12,4 +12,7 @@ Todavía no hay nada
 
 ## Plantillas
 
-- [[Lugar]]
+- [[Lugar|Plantilla: Lugar]]
+- [[Organización|Plantilla: Organización]]
+- [[Personaje|Plantilla: Personaje]]
+- [[Criaturas|Plantilla: Criaturas]]
