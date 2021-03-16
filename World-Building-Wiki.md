@@ -19,6 +19,8 @@ Para vincular a otra página de la wiki, se utiliza el siguiente texto:
 
 ```[[Nombre a mostrar|Nombre página#título-cambiando-espacios-por-guiones]]```
 
+La versión simplificada es simplemente usar `[[Nombre página]]` y se vinculará automáticamente mostrando el nombre de la página.
+
 En términos de qué vincular y cuándo, como regla de pulgar, cada vez que se realice una mención explícita a la página, vincularla. Con esto, me refiero a que si, por ejemplo, yo estoy escribiendo la página de un personaje que se llama Alberto, y que tiene una hermana llamada Belén, tengo que vincular a Belén cada vez que escriba su nombre. No es el caso, si la menciono como "la hermana de Alberto". 
 
 La excepción a esta regla es cuando nunca se hizo una mención explícita a la página. Entonces, se debe vincular la primera vez que se la menciona.
