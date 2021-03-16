@@ -17,7 +17,7 @@ Cualquier página que no encaje en una de las categorías anteriores puede (o no
 
 Para vincular a otra página de la wiki, se utiliza el siguiente texto:
 
-```[[Nombre a mostrar|Nombre página]]```
+```[[Nombre a mostrar|Nombre página#título-cambiando-espacios-por-guiones]]```
 
 En términos de qué vincular y cuándo, como regla de pulgar, cada vez que se realice una mención explícita a la página, vincularla. Con esto, me refiero a que si, por ejemplo, yo estoy escribiendo la página de un personaje que se llama Alberto, y que tiene una hermana llamada Belén, tengo que vincular a Belén cada vez que escriba su nombre. No es el caso, si la menciono como "la hermana de Alberto". 
 
