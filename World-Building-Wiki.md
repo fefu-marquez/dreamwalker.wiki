@@ -13,7 +13,7 @@ Cada página sigue alguno de los siguientes formatos (links a las plantillas):
 
 Cualquier página que no encaje en una de las categorías anteriores puede (o no) usar la siguiente [[Entrada Genérica|Plantilla: Entrada Genérica]].
 
-### Vincular a otras páginas.
+### Vincular a otras páginas
 
 Para vincular a otra página de la wiki, se utiliza el siguiente texto:
 
