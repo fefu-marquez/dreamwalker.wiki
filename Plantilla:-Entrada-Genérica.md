@@ -1,3 +1,4 @@
+```markdown
 # [Nombre Entrada]
 
 ![placeholder.png](https://complianz.io/wp-content/uploads/2019/03/placeholder-300x202.jpg)
@@ -18,3 +19,4 @@
 
 [Descripción detallada de la entrada.]
 
+```
