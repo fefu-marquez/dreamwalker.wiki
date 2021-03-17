@@ -12,6 +12,7 @@ Todavía no hay nada
 
 ## Plantillas
 
+- [[Entrada Genérica|Plantilla: Entrada Genérica]]
 - [[Especies|Plantilla: Especie]]
 - [[Lugar|Plantilla: Lugar]]
 - [[Organización|Plantilla: Organización]]
