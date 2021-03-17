@@ -1,3 +1,4 @@
+```markdown
 # [Nombre Especie]
 
 ![placeholder-race.png](https://complianz.io/wp-content/uploads/2019/03/placeholder-300x202.jpg)
@@ -55,3 +56,5 @@
 | [Suertudo] | [Esta habilidad permite a su portador contar con una suerte anormal.] |
 |            |                                                                       |
 |            |                                                                       |
+
+```
