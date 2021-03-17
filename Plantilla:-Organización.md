@@ -12,7 +12,7 @@
 
 ## Descripción general
 
-[Descripción general de cómo es el lugar, y dónde se ubica.]
+[Descripción general de la organización y a qué se dedica.]
 
 ### Información básica
 
