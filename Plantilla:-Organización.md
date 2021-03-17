@@ -1,3 +1,4 @@
+```markdown
 # [Nombre organización]
 
 ![placeholder-place.png](https://complianz.io/wp-content/uploads/2019/03/placeholder-300x202.jpg)
@@ -37,3 +38,4 @@
 ## Historia
 
 [Descripción detallada, incluyendo detalles sobre la historia de la organización en sí. Su origen, y su actualidad.]
+```
