@@ -1,3 +1,4 @@
+```markdown
 # [Nombre Personaje]
 
 ![placeholder-character.png](https://thumbs.dreamstime.com/b/omita-al-avatar-placeholder-de-la-foto-icono-del-perfil-124557887.jpg)
@@ -80,3 +81,5 @@
 | [Suertudo] | [Esta habilidad permite a su portador contar con una suerte anormal.] |
 |            |                                                                       |
 |            |                                                                       |
+
+```
