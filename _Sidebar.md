@@ -1,16 +1,16 @@
 # Links principales
 
 - [[Home]]
-- [[Code Wiki]]
-- [[World Building Wiki]]
+- [[👨‍💻 Code Wiki|Code Wiki]]
+- [[📚 World Building Wiki|World Building Wiki]]
 
 # Code
 
 Todavía no hay nada
 
-# World Building
+# 📚 World Building
 
-## Plantillas
+## ✍️ Plantillas
 
 - [[Entrada Genérica|Plantilla: Entrada Genérica]]
 - [[Especies|Plantilla: Especie]]
