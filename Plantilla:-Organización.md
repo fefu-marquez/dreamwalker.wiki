@@ -36,4 +36,4 @@
 
 ## Historia
 
-[Descripción detallada, incluyendo detalles sobre la historia la organización en sí. Su origen, y su actualidad.]
+[Descripción detallada, incluyendo detalles sobre la historia de la organización en sí. Su origen, y su actualidad.]
