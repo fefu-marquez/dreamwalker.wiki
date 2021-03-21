@@ -52,3 +52,5 @@ Se pueden vincular páginas que no existen. GitHub genera un link que nos llevar
 #### Vincular a un título interno de una página
 
 A veces, es posible que nos interese crear un vínculo que nos lleve directamente a una sección de una página de la wiki. Es posible crear anchors a los títulos de la wiki usando el formato mostrado anteriormente para generar el vínculo. Simplemente ponemos el nombre de la página (si es dentro de la misma página se omite), seguido de un `#` y el título cambiando los espacios por `-`.
+
+Esto es una prueba
