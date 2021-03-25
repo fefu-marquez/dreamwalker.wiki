@@ -10,4 +10,4 @@
 
 ## Descripción general
 
-Los caminasueños son personas que tienen la habilidad de viajar fuera de sus [[Burbujas de sueño]].
+Los caminasueños son personas que tienen la habilidad de viajar fuera de su [[Burbuja de sueño]]. Esta habilidad sólo puede ser adquirida por unos pocos maestros de su propia mente.
