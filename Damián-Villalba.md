@@ -5,8 +5,8 @@
 ## Estado entrada
 
  - [ ] Borrador.
- - [x] Empezada.
- - [ ] En progreso.
+ - [ ] Empezada.
+ - [x] En progreso.
  - [ ] Muy detallada.
  - [ ] Completa.
 
