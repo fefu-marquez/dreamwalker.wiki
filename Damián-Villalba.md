@@ -78,8 +78,21 @@ Pelo corto, anteojos, ojeras. Viste formalmente en el trabajo, y mantiene un ent
 
 ## Habilidades
 
-|   Nombre   |                          Descripción                                  |
-|:----------:|:---------------------------------------------------------------------:|
-| Dreamwalker | Puede viajar entre [[Burbujas|Burbuja]]. |
-|            |                                                                       |
-|            |                                                                       |
+<table>
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Descripción</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Dreamwalker</td>
+      <td>Puede viajar entre [[Burbujas|Burbuja]].</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
