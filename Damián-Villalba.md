@@ -39,7 +39,7 @@ Damián es una persona pragmática, frontal, con pocas pulgas, y que parece esta
 
 ### Apariencia física
 
-
+Pelo corto, anteojos, ojeras. Viste formalmente en el trabajo, y mantiene un entorno limpio y ordenado. No es el caso en su departamento. 
 
 ## Aspectos principales
 
@@ -47,11 +47,14 @@ Damián es una persona pragmática, frontal, con pocas pulgas, y que parece esta
 
 **Ideales**:
 
-- [El mundo no tiene salvación.]
+- Las relaciones sociales son algo secundario.
+- Mantiene una relación estrictamente profesional con sus compañeros de trabajo.
+- Cumplir las deadlines es la máxima prioridad.
 
 **Fallas**:
 
-- [Poca inteligencia.]
+- Trabaja demasiado. No sabe cuándo parar.
+- Poca atención a su salud personal.
 
 **Objetivos**:
 
@@ -77,6 +80,6 @@ Damián es una persona pragmática, frontal, con pocas pulgas, y que parece esta
 
 |   Nombre   |                          Descripción                                  |
 |:----------:|:---------------------------------------------------------------------:|
-| [Suertudo] | [Esta habilidad permite a su portador contar con una suerte anormal.] |
+| Dreamwalker | Puede viajar entre burbujas. |
 |            |                                                                       |
 |            |                                                                       |
