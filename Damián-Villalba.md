@@ -88,7 +88,7 @@ Pelo corto, anteojos, ojeras. Viste formalmente en el trabajo, y mantiene un ent
   <tbody>
     <tr>
       <td>Dreamwalker</td>
-      <td>Puede viajar entre [[Burbujas|Burbuja]].</td>
+      <td>Puede viajar entre [[Burbujas|Burbuja de sueño]].</td>
     </tr>
     <tr>
       <td></td>
