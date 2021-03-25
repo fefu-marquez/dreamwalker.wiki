@@ -58,11 +58,11 @@ Pelo corto, anteojos, ojeras. Viste formalmente en el trabajo, y mantiene un ent
 
 **Objetivos**:
 
-- [Dominar el mundo.]
+- Dormir bien.
 
 **Características**:
 
-- [Le gusta el queso.]
+- Sufre de insomnio.
 
 ## Trasfondo
 
@@ -80,6 +80,6 @@ Pelo corto, anteojos, ojeras. Viste formalmente en el trabajo, y mantiene un ent
 
 |   Nombre   |                          Descripción                                  |
 |:----------:|:---------------------------------------------------------------------:|
-| Dreamwalker | Puede viajar entre burbujas. |
+| Dreamwalker | Puede viajar entre [[Burbujas|Burbuja]]. |
 |            |                                                                       |
 |            |                                                                       |
