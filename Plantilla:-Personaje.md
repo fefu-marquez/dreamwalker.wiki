@@ -40,7 +40,7 @@
 
 ### Apariencia física
 
-[Decripción física del personaje.]
+[Descripción física del personaje.]
 
 ## Aspectos principales
 
