@@ -1,4 +1,4 @@
-# Burbuja
+# Burbuja de sueño
 
 ## Estado entrada
 
